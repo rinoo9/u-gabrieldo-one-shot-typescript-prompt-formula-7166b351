@@ -1,0 +1,8 @@
+[![make.fun · u-gabrieldo-one-shot-typescript-prompt-formula-7166b351](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351?utm_source=github&utm_medium=readme&utm_campaign=u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
+[![rank](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/rinoo9/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/rank.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
+[![reward](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/rinoo9/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/reward.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351?utm_source=github&utm_medium=readme&utm_campaign=u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
+# One-Shot TypeScript Prompt Formula
+
+ROLE: senior TS dev. GOAL: one clean, runnable TypeScript app in a single pass. CONTEXT: stack, entry file, no existing code. RULES: 1) Plan types first: strict interfaces, no any. 2) One file per concern, max 150 lines each. 3) No placeholder TODOs; every function implemented. 4) Handle errors at boundaries, never swallow. 5) npm run build + test must pass before answering. OUTPUT: file tree, full code per file, install + run commands. VERIFY: list 3 edge cases tested and the exact command output.
+
+A one-shot TypeScript prompt formula entry for the make.fun bounty "One-Shot TypeScript Prompt Formula".
