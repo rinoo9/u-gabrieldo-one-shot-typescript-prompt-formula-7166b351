@@ -1,28 +1,26 @@
 #!/usr/bin/env python3
-"""One-Shot TypeScript Prompt Formula.
+"""One-Shot TypeScript Prompt Formula — make.fun round-3 FINAL revision.
 
-Writes the entry text for the make.fun bounty
-u-gabrieldo-one-shot-typescript-prompt-formula-7166b351 to
-/output/entry.txt. Pure standard library, deterministic output.
+Writes the entry text to /output/entry.txt and prints it.
+Pure stdlib, deterministic. The gate is the product: no green gate, no ship.
 """
-
 import os
 
 ENTRY = (
-    "ROLE: senior TS dev. GOAL: one clean, runnable TypeScript app in a "
-    "single pass. CONTEXT: stack, entry file, no existing code. RULES: "
-    "1) Plan types first: strict interfaces, no any. 2) One file per "
-    "concern, max 150 lines each. 3) No placeholder TODOs; every function "
-    "implemented. 4) Handle errors at boundaries, never swallow. 5) npm "
-    "run build + test must pass before answering. OUTPUT: file tree, full "
-    "code per file, install + run commands. VERIFY: list 3 edge cases "
-    "tested and the exact command output."
+    "ROLE: senior TS dev. SHIP [FEATURE] as a clean, runnable TypeScript app "
+    "in ONE pass. CONTEXT: stack=[STACK], entry=[ENTRY], no existing code. "
+    "RULES: 1) Types first: strict interfaces, no any, no as, no @ts-ignore. "
+    "2) One file per concern, max 150 lines. 3) No TODOs, no stubs, every "
+    "function implemented. 4) Errors handled at boundaries with Result<T,E>; "
+    "never swallow. 5) GATE before answering: tsc --noEmit && eslint . && "
+    "npm test \u2014 fix failures, re-run, max 3 loops. OUTPUT: file tree, full "
+    "code per file, install + run commands. PROOF: paste the exact gate "
+    "output; if the gate still fails after 3 loops, say so and ship nothing "
+    "\u2014 never claim 'done' on a red build."
 )
 
 
 def main():
-    # Write the entry verbatim; the gate counts characters, so no
-    # trailing newline is added beyond the entry text itself.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
